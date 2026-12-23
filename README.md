@@ -1,120 +1,41 @@
-# 📝 ToDo Pro
+# ToDo Pro
 
-A modern and responsive **To-Do List Web Application** built with **HTML, CSS, and JavaScript**.
+A modern, responsive to-do list web application built with HTML, CSS and JavaScript. It helps users manage daily tasks with priorities, due dates, search, filtering, dark mode and local storage.
 
-It helps users manage daily tasks with features like task priority, due dates, search, filtering, dark mode, and local storage.
+🌐 **Live demo:** https://bikashyadav-dev.github.io/ToDo-Pro/
 
----
+## Features
 
-## 🚀 Live Demo
+- Add, edit and delete tasks
+- Mark tasks as complete
+- Task priority levels
+- Due dates
+- Search tasks
+- Filter tasks (all, pending, completed)
+- Dark mode
+- Tasks saved in browser local storage
+- Responsive design for mobile and desktop
 
-👉 https://bikashahir357-oss.github.io/ToDo-Pro/
-
-> *(Update this link after GitHub Pages is enabled.)*
-
----
-
-## 📸 Screenshot
-
-![ToDo Pro](assets/screenshot.png)
-
-
----
-
-## ✨ Features
-
-- ✅ Add Tasks
-- ✏️ Edit Tasks
-- 🗑️ Delete Tasks
-- ✔️ Mark Tasks as Completed
-- 💾 Local Storage Support
-- 🔍 Live Search
-- 🎯 Filter (All / Pending / Completed)
-- ⭐ Task Priority (High / Medium / Low)
-- 📅 Due Date
-- 📊 Dashboard Statistics
-- 📈 Progress Bar
-- 🌙 Dark / Light Mode
-- 📤 Export Tasks (JSON)
-- 📥 Import Tasks (JSON)
-- 🧹 Clear Completed Tasks
-- 🗑️ Delete All Tasks
-- 📱 Fully Responsive Design
-- ✨ Modern Glassmorphism UI
-
----
-
-## 🛠️ Technologies Used
+## Tech stack
 
 - HTML5
 - CSS3
-- JavaScript (ES6)
-- Local Storage API
-- Font Awesome
+- JavaScript (vanilla)
+- Browser `localStorage`
 
----
+## How to run locally
 
-## 📂 Project Structure
+1. Clone the repository:
 
-```text
-ToDo-Pro/
-│
-├── index.html
-├── style.css
-├── script.js
-├── README.md
-│
-└── assets/
-    └── screenshot.png
-```
+   ```bash
+   git clone https://github.com/bikashyadav-dev/ToDo-Pro.git
+   ```
 
----
-
-## 📥 Installation
-
-1. Clone the repository
-
-```bash
-git clone https://github.com/bikashahir357-oss/ToDo-Pro.git
-```
-
-2. Open the project folder
-
-```bash
-cd ToDo-Pro
-```
-
+2. Open the project folder.
 3. Open `index.html` in your browser.
 
----
+No installation or build step is required.
 
-## 🎯 Future Improvements
+## Author
 
-- 📂 Categories
-- 🖱️ Drag & Drop Tasks
-- 📅 Calendar View
-- 🔔 Browser Notifications
-- 📊 Charts & Analytics
-- ☁️ Cloud Sync
-- 📱 Progressive Web App (PWA)
-
----
-
-## 👨‍💻 Author
-
-**Bikash Ahir**
-
-- GitHub: https://github.com/bikashahir357-oss
-- LinkedIn: *(https://www.linkedin.com/in/bikash-yadav-1b4888292)*
-
----
-
-## ⭐ Support
-
-If you like this project, please **give it a ⭐ on GitHub**.
-
----
-
-## 📄 License
-
-This project is licensed under the **MIT License**.
+**Bikash Yadav** — [GitHub](https://github.com/bikashyadav-dev) · [LinkedIn](https://www.linkedin.com/in/bikash-yadav-1b4888292) · [Portfolio](https://bikashyadav-dev.github.io/PortFolio)
